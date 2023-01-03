@@ -1,5 +1,3 @@
-## **Resume Management System** 
-
 ## General Information about Application
 
 The Resume Management System is a desktop application running on Windows that can easily
