@@ -29,6 +29,9 @@ the user is provided in the system in pdf form and can be exported. Generated CV
 The first screen encountered when the application is opened is the home screen. There are filtering buttons in the upper pane of the Home screen. 
 These fields are separated as NAME, SURNAME, DEPARTMENT. In department search field, it is not a problem to write half the information in the blanks 
 that need to be filled during the filtering process, because the filtering part can search accordingly even if the desired part is written incompletely. Under the filtering section, the files in the system appear sequentially with name, surname, department, and file name.
+The home screen of the application: 
+
+![image](https://user-images.githubusercontent.com/66955622/210445638-6196acf2-bd90-491e-b59f-dd7477c690a3.png)
 
 ## Sidebar Button on the Home Screen
 
