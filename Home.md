@@ -1,4 +1,6 @@
-# General Information about Application
+#Resume Management System
+
+## General Information about Application
 
 The Resume Management System is a desktop application running on Windows that can easily
 add, delete, edit, upload or view CVs. This application is mainly for department heads at our
