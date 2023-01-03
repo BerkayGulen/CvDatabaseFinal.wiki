@@ -1,4 +1,4 @@
-## General Information about Application
+# General Information about Application
 
 The Resume Management System is a desktop application running on Windows that can easily
 add, delete, edit, upload or view CVs. This application is mainly for department heads at our
@@ -22,5 +22,32 @@ has to click once on the listed file and then click the edit icon.
 the user is provided in the system in pdf form and can be exported. Generated CV is listed on the homepage.
 
 6. The sixth and last part is the Delete part. After clicking on the listed CVs and selecting them, the file is deleted by clicking the delete icon.
+
+## Home Screen
+
+The first screen encountered when the application is opened is the home screen. There are filtering buttons in the upper pane of the Home screen. 
+These fields are separated as NAME, SURNAME, DEPARTMENT. In department search field, it is not a problem to write half the information in the blanks 
+that need to be filled during the filtering process, because the filtering part can search accordingly even if the desired part is written incompletely. Under the filtering section, the files in the system appear sequentially with name, surname, department, and file name.
+
+## Sidebar Button on the Home Screen
+
+* **Download**:
+ It is the section that is used to export the CV files created in the application as PDF, that is, to download them to the computer.
+
+* **Upload**:
+ It is a section used to upload a CV file to the application. In this section, there is an obligation to enter the NAME, SURNAME. If the NAME, SURNAME  are not entered, the application will not accept the download and the file will not be uploaded to the application. If all operations are done correctly, the user can see the added CV listed.
+
+* **Edit**:  If the file wanted to edit is clicked once and then the edit icon is clicked, the user can edit NAME, SURNAME and SKILLS section if desired. The user can also change the uploaded file. All the sections are optional.
+
+* **Generate**: 
+ When the icon is clicked in the CV Generate functionality, the user sees 4 fields where the user can fill. These fields consist of NAME, SURNAME, DEPARTMENT and SKILLS, respectively. The Skills section covers the optional skills, departments, awards, or areas to be added to, which the person who wants to Generate CV can optionally fill. When the CV is Generated, the user can see his own CV among the listed CVs.
+
+* **Delete**:
+  A CV file that is desired to be deleted is first clicked on and can be deleted by clicking the delete icon.
+
+## Release
+
+## Design Document
+[SE-302-DesignDocument-Team7.pdf](https://github.com/BerkayGulen/CvDatabaseFinal/files/10339439/SE-302-DesignDocument-Team7.pdf)
 
 
