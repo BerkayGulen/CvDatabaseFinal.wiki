@@ -31,7 +31,7 @@ These fields are separated as NAME, SURNAME, DEPARTMENT. In department search fi
 that need to be filled during the filtering process, because the filtering part can search accordingly even if the desired part is written incompletely. Under the filtering section, the files in the system appear sequentially with name, surname, department, and file name.
 The home screen of the application: 
 
-![image](https://user-images.githubusercontent.com/66955622/210445638-6196acf2-bd90-491e-b59f-dd7477c690a3.png)
+![image](https://user-images.githubusercontent.com/66955622/210622128-641b2b10-9be2-40f4-8fb3-625fc76b1fa0.png)
 
 ## Sidebar Button on the Home Screen
 
