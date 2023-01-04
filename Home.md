@@ -49,6 +49,13 @@ The home screen of the application:
 * **Delete**:
   A CV file that is desired to be deleted is first clicked on and can be deleted by clicking the delete icon.
 
+## Getting Started
+### Prerequisites
+It is a standalone application that does not depend on any other application or service.
+### Installation
+After installing setup.exe file on the computer, you can start using the program by running this .exe file. There is no extra setup required.
+It is recommended to install the application in 'D' directory for better operation.
+
 ## Release
 
 ## Design Document
