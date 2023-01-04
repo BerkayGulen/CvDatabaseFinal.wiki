@@ -59,6 +59,5 @@ It is recommended to install the application in 'D' directory for better operati
 ## Release
 
 ## Design Document
-[SE-302-DesignDocument-Team7.pdf](https://github.com/BerkayGulen/CvDatabaseFinal/files/10339439/SE-302-DesignDocument-Team7.pdf)
-
+[SE 302 Design Document Team No 7.pdf](https://github.com/BerkayGulen/CvDatabaseFinal/files/10346266/SE.302.Design.Document.Team.No.7.pdf)
 
